@@ -20,5 +20,5 @@ After I click the "My profile", I can input all the information that I want to c
 
 Cancel the changes:
 
-If I am a user, I should click “cancel” to keep the information all the same with the original information.
+If I don't want to change, I should click “cancel” to keep the information all the same with the original information.
 
