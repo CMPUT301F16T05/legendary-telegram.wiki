@@ -10,7 +10,7 @@ o	As a rider, I want to be notified if my request is accepted.
 o	As a rider, I want to cancel requests.
 o	As a rider, I want to be able to phone or email the driver who accepted a request.
 o	As a rider, I want an estimate of a fair fare to offer to drivers.
-♣	As a rider - Go Home Button: Just click on the button, the app will automatically set start location as current location, and set end location as home address (stored in user profile). 
+♣	As a rider - Go Home Button: Just click on the button, the app will automatically set start location as current location, and set end location as home address (stored in the user profile). 
 ♣	As a rider, I want to choose a history location that I have been to from a list just below the location enter box (Use search box).  
 
 Status: 
@@ -21,7 +21,7 @@ User Profile:
 o	As a user, I want to edit the contact information in my profile.
 o	As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. 
 ♣	As a driver, 
-♣	As a rider, I want to be able to store home address in user profile (Others cannot see it).  
+♣	As a rider, I want to be able to store home address in the user profile (Others cannot see it).  
 ♣	As a rider, I want to automatically store the history location that I have been to (have completed a ride) online. 
 
 Searching: 
