@@ -1,4 +1,5 @@
-Create the account
+Create the account:
+
 It is the first time to use the app, and I click” create a new account”. I input the username that I want to use, and click “check availability”. After it shows “available”(US 03.01.01), I input my password and enter it again to make sure it’s correct. Then I enter my name, address, phone number and email address. Then I see a place for the “rider information” and a place for the “driver information”, but they are not required so I just click “Confirm” and I received a confirm email. I clicked “Verify” and I can use the account now.
 
 Forget the Password:
