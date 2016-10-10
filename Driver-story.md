@@ -1,7 +1,11 @@
 all tests should be done with controlled test users and jobs
+
 Design questions:
+
 	real time updating for job list?
+
 	if not, then what interval to use (suggest 30-60 seconds)
+
 	acks are a guaranteed interrupt, should it proc a refresh as well?
 
 D1: view list of all available jobs and their details
