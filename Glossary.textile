@@ -1,0 +1,10 @@
+CMPUT 301 Project Team 5
+Glossary of Project Terms
+
+User - People using the app can be a Driver one day or a Rider another. "User" is a simple way to describe their information that is not subject to change whether a Driver or Rider.
+
+Driver - A person with a vehicle, offering rides from one location to another, at a price.
+
+Rider - A person who wishes to go from one location to another and is willing to pay a price.
+
+Request - A Rider's stated travel objective; to go from one point to another. 
