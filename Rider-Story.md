@@ -2,6 +2,8 @@ CMPUT 301 Project Team 5
 Use Case Scenario for "Rider"
 Keith Mills
 Initially Created: October 10th, 2016
+*To-do after thinking this through with Eddie's advice. We're going to need a lot of back and forth handshaking to handle Wifi interruptions and the sort. 
+Also, should probably have "mini" user classes for potential customers/buyers (Riders and Drivers)
 
 US 01.01.01 and 10.01.01:
 | Description | Rider creates ride request between two locations, possibly specifying by geo locations |
@@ -23,7 +25,6 @@ US 01.02.01:
 | Basic Flow | Launch app in Rider mode, the screen that pops up with display a list of open requests created. If there are no open requests, nothing except the settings and button for making new requests will be shown. |
 
 US 01.03.01:
-When a driver accepts a request the .string() method of the request is changed for the display and a notifcation is triggered depending on volume setting. (Assume droid OS handles a lot of this sound/vibrate)
 | Description | Rider wishes to be notified when an open request has been accepted by a Driver |
 | Actors | Main rider user and external Driver user|
 | Goal | The ability to initiate dialogue/transport with a Driver. |
@@ -38,21 +39,19 @@ When a driver accepts a request the .string() method of the request is changed f
  2. Driver does not received confirmation due to lack of WIFI. A timeout by the user will warn them. |
 
 US 01.04.01:
-Rider would click on open request from main rider screen and see list of accepted drivers (if any) they would also have a button to cancel the request. Clicking this would trigger a pop-up with "OK" and "Cancel"
-| Description | <brief description> |
-| Actors | <list of actors involved> |
-| Goal | <what do the actors expect to get out of this?> |
-| Trigger | <what action initiates this use case?> |
-| Preconditions | <what actions must have HAD to have happened prior to this taking place?> |
-| Post conditions | <what is the desired effect that this use case has?> |
-| Basic Flow | <list of steps that occur in this use case, taken by actors> |
-| Exceptions | <things that could go wrong, HOW you will handle it> |
-| Related | <optional: list of related artifacts> |
+| Description | Rider wishes to cancel request. |
+| Actors | Main user Rider |
+| Goal | Previously made request is cancelled; I.E. will not see accepted requests from Driver's, nor see the Request on their main page. |
+| Trigger | Desire to cancel request. |
+| Preconditions | There must be an exiting, open request. |
+| Post conditions | Request no longer open, no longer visible to user, potential Driver's notified of cancellation. |
+| Basic Flow | User logs on as Rider. Performs actions to cancel an existing open request. Request disappears. App sends information of cancellation to Driver's. |
+| Exceptions | No WIFI at time of cancelation. In which case offers from Driver's will be handled by keeping a log of cancelled requests and sending them back a message regarding the cancellation. |
 
 US 01.05.01:
 When a driver accepts the request their contact info will be sent over as well via elasticsearch. 
 When the rider clicks on the request they will see each accepted driver and the contact info in a list.
-| Description | <brief description> |
+| Description | Main user Rider wants to contact external user Driver via phone or email |
 | Actors | <list of actors involved> |
 | Goal | <what do the actors expect to get out of this?> |
 | Trigger | <what action initiates this use case?> |
