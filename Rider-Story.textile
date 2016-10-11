@@ -1,7 +1,3 @@
-
-***
-
-***
 CMPUT 301 Project Team 5
 Use Case Scenario for "Rider"
 Keith Mills
