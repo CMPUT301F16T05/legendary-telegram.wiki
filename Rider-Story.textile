@@ -1,3 +1,7 @@
+
+***
+
+***
 CMPUT 301 Project Team 5
 Use Case Scenario for "Rider"
 Keith Mills
@@ -109,3 +113,8 @@ US 08.03.01:
 | Post conditions | Request made, user notified that no wifi means no Driver's will see it. Told that the app will attempt to repost when Wifi is established. |
 | Basic Flow | User creates request while not having a WIFI connection. App realizes this and posts notification about no wifi connection. Says it will try to post it again when there is a connection. |
 | Exceptions | Lack of WIFI connection goes on for a very long time (1hr or more?), draining battery life. Possible solution would be to send additional notifications asking if the request is necessary or if they can delete it. |
+***
+
+***
+
+***
