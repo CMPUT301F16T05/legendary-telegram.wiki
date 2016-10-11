@@ -1,24 +1,33 @@
-Create the account:
+User Story
 
-It is the first time to use the app, and I click” create a new account”. I input the username that I want to use, and click “check availability”. After it shows “available”(US 03.01.01), I input my password and enter it again to make sure it’s correct. Then I enter my name, address, phone number and email address. Then I see a place for the “rider information” and a place for the “driver information”, but they are not required so I just click “Confirm” and I received a confirm email. I clicked “Verify” and I can use the account now.
+US 03.01.01
 
-Forget the Password:
+| Description | User has a unique username which links with all his contact information and other profile |
+| Actors | All users |
+| Goal | Create a new account with a unique username |
+| Trigger | When users use this app without an account |
+| Preconditions | Open the app and don't have an account |
+| Post conditions | User gets an account with a unique username and can log in the app by entering his username and password |
+| Basic Flow | 1. user opens the app
+               2. enter "Create an account" page
+               3. input the username and check if it is available
+               4. after input all the other information, input the verify code in the email
+               5. use the username and password to log in|
+| Exceptions | 1. the username has been used:
+                  show a note next to the textbox, "The username has been used", and the user should use another one
+               2. the phone number and email are not in the correct form:
+                  show a note next to the textbox, "The phone number/email are not in the correct form", and the user should check and correct it |
 
-When I log in, I forget my password. I should click “Forget the Password”, and go to the email to check the code. After this, input it and then input the new password and enter it again.
+US 03.02.01
 
-Change Profile/Password:
-
-When I log in, I need to input my username and the password into the correct places. After I log in, I click the menu on the top-right, it shows an option “My profile”.
-
-Change the Password:	
-
-I should click “Change the password”, input the old password, input the new password and enter it again. Click “Confirm” and I can use the new password now.
-
-Change the Profile:
-
-After I click the "My profile", I can input all the information that I want to change, make sure they are the correct form and click “save” to save all the changes.(US 03.02.01)
-
-Cancel the changes:
-
-If I don't want to change, I should click “cancel” to keep the information all the same with the original information.
-
+| Description | User can edit his information at anytime |
+| Actors | All users |
+| Goal | Successfully change the information shown in "My Profile" |
+| Trigger | User wants to change the information that is wrong or not available |
+| Preconditions | User logs in and enter "My Profile" page in the main menu |
+| Post conditions | The information in "My Profile" shown to users has changed and saved |
+| Basic Flow | 1. Users log in
+               2. enter "My Profile" page which can be found in the menu
+               3. change the information that they want to change, except the username(?) and save|
+| Exceptions | 1. the phone number and email are not in the correct form:
+                  show a note next to the textbox, "The phone number/email are not in the correct form", and the user should check and correct it |
