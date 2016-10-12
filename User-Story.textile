@@ -6,7 +6,7 @@ US 03.01.01
 | Actors | All users |
 | Goal | Create a new account with a unique username |
 | Trigger | When users use this app without an account |
-| Preconditions | Open the app and don't have an account |
+| Preconditions | Open the app |
 | Post conditions | User gets an account with a unique username and can log in the app by entering his username and                       password |
 | Basic Flow | 1. user opens the app
                2. enter "Create an account" page
