@@ -5,8 +5,8 @@ US 03.01.01
 | Description | User has a unique username which links with all his contact information and other profile |
 | Actors | All users |
 | Goal | Create a new account with a unique username |
-| Trigger | When users use this app without an account |
-| Preconditions | Open the app |
+| Trigger | Open the app |
+| Preconditions | When users use this app without an account |
 | Post conditions | User gets an account with a unique username and can log in the app by entering his username and                       password |
 | Basic Flow | 1. user opens the app
                2. enter "Create an account" page
@@ -23,8 +23,8 @@ US 03.02.01
 | Description | User can edit his information at anytime |
 | Actors | All users |
 | Goal | Successfully change the information shown in "My Profile" |
-| Trigger | User wants to change the information that is wrong or not available |
-| Preconditions | User logs in and enters "My Profile" page in the main menu |
+| Trigger | User logs in and enters "My Profile" page in the main menu |
+| Preconditions | User wants to change the information that is wrong or not available |
 | Post conditions | The information in "My Profile" shown to users has changed and saved |
 | Basic Flow | 1. Users log in
                2. enter "My Profile" page which can be found in the menu
@@ -37,8 +37,8 @@ US 03.03.01
 | Description | Users want to get the contact information of the others |
 | Actors | All users |
 | Goal | Get the contact information of the person they want to contact with |
-| Trigger | Rider views the information of drivers who accpet his request; driver views the information of rider of his accepted request |
-| Preconditions | There is an existing request between the rider and drivers, and entering in the page of riders/drivers list |
+| Trigger | There is an existing request between the rider and drivers, and entering in the page of riders/drivers list |
+| Preconditions | Rider views the information of drivers who accpet his request; driver views the information of rider of his accepted request |
 | Post conditions | Rider and Driver can get the contact information of each other |
 | Basic Flow | 1. Choose the Driver/Rider 
 	       2. the contact information shown on the screen |
