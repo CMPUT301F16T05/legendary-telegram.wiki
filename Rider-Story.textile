@@ -6,6 +6,7 @@ Initially Created: October 10th, 2016
 Also, should probably have "mini" user classes for potential customers/buyers (Riders and Drivers)
 
 US 01.01.01 and 10.01.01:
+
 | Description | Rider creates ride request between two locations, possibly specifying by geo locations |
 | Actors | Main rider user. |
 | Goal | Create new ride request to operate on/observe |
