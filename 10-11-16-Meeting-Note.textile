@@ -10,8 +10,8 @@ Here are the meeting notes Eddie gave us on 10/11/16. In point form:
 
 Done & TO DO 
 * Keith: Rider Story, rider Storyboard and User Storyboard.
-         Will do Driver Storyboard and test code.
-* Tom & Tony (Blocker): Release Plan ...(Something I can't really recognize)
+         Will do Driver Storyboard when Driver Story done.
+* Tom & Tony (Blocker): Release Plan revision for parts 4 and 5.
 * Randy: Driver Story 
          Will fix it and do the test cases.
 * Daniel: User Profile
