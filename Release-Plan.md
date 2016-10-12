@@ -1,4 +1,4 @@
-####Release Plan   
+###Release Plan   
 For Project Part 4:   
 [Rider Story](https://github.com/CMPUT301F16T05/legendary-telegram/wiki/Rider-Story):   
 - [ ] US 01.01.01 and 10.01.01 - Locations request by geo-location  
