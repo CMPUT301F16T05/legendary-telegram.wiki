@@ -31,3 +31,16 @@ US 03.02.01
                3. change the information that they want to change, except the username(?) and save|
 | Exceptions | 1. the phone number and email are not in the correct form:
                   show a note next to the textbox, "The phone number/email are not in the correct form", and the user should check and correct it |
+
+US 03.03.01
+
+| Description | Users want to get the contact information of the others |
+| Actors | All users |
+| Goal | Get the contact information of the person they want to contact with |
+| Trigger | Rider views the information of drivers who accpet his request; driver views the information of rider of his accepted request |
+| Preconditions | There is an existing request between the rider and drivers |
+| Post conditions | Rider and Driver can get the contact information of each other |
+| Basic Flow | 1. Choose the Driver/Rider 
+	       2. the contact information shown on the screen |
+| Exceptions | ? |
+| Related | <optional: list of related artifacts> |
