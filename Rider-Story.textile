@@ -18,6 +18,7 @@ US 01.01.01 and 10.01.01:
 | Exceptions | No WIFI, therefore unable to post request. App will attempt to post request once WIFI access has been restored. Notification will be given to user. |
 
 US 01.02.01:
+
 | Description | Rider is able to view current open requests |
 | Actors | Main rider user |
 | Goal | Check open requests |
@@ -26,6 +27,7 @@ US 01.02.01:
 | Basic Flow | Launch app in Rider mode, the screen that pops up with display a list of open requests created. If there are no open requests, nothing except the settings and button for making new requests will be shown. |
 
 US 01.03.01:
+
 | Description | Rider wishes to be notified when an open request has been accepted by a Driver |
 | Actors | Main rider user and external Driver user|
 | Goal | The ability to initiate dialogue/transport with a Driver. |
@@ -40,6 +42,7 @@ US 01.03.01:
  2. Driver does not received confirmation due to lack of WIFI. A timeout by the user will warn them. |
 
 US 01.04.01:
+
 | Description | Rider wishes to cancel request. |
 | Actors | Main user Rider |
 | Goal | Previously made request is cancelled; I.E. will not see accepted requests from Driver's, nor see the Request on their main page. |
@@ -50,6 +53,7 @@ US 01.04.01:
 | Exceptions | No WIFI at time of cancelation. In which case offers from Driver's will be handled by keeping a log of cancelled requests and sending them back a message regarding the cancellation. |
 
 US 01.05.01:
+
 | Description | Main user Rider wants to contact external user Driver via phone or email |
 | Actors | Main user Rider and external user Driver |
 | Goal | Rider wishes to see Driver's email and phone information |
@@ -60,6 +64,7 @@ US 01.05.01:
 | Exceptions | No info from Driver. Likely solutions are to simply say "N/A" (Default if Driver never filled out contact info) or not allow a Driver to accept requests without valid contact info. |
 
 US 01.06.01:
+
 | Description | Rider wants to see an estimate of travel fee from Driver. |
 | Actors | Main user Rider and external user Driver |
 | Goal | Rider would see estimate of travel fare. |
@@ -70,6 +75,7 @@ US 01.06.01:
 | Exceptions | Driver did not attach a fee: Rider won't see it, will have to phone/email. |
 
 US 01.07.01:
+
 | Description | Request complete. Closing and paying. |
 | Actors | Main user Rider and external user Driver |
 | Goal | Rider successfully completes request and closes it, paying Driver. |
@@ -79,6 +85,7 @@ US 01.07.01:
 | Basic Flow | Rider accesses open request and declares it complete. |
 
 US 01.08.01:
+
 | Description | Rider picks a Driver from possible list of Drivers. |
 | Actors | Main user Rider and external user Driver(s). |
 | Goal | Confirm a Driver. |
@@ -88,6 +95,7 @@ US 01.08.01:
 | Basic Flow | Rider clicks on open request that has been accepted by at least one Driver. New screen pops up showing request with all accepting Drivers. User is allowed to pick from them based on contact info/price estimates given by their confirmations. |
 
 US 02.01.01:
+
 | Description | Rider sees status of request. |
 | Actors | Main user Rider. |
 | Goal | Check status of request. |
@@ -96,12 +104,14 @@ US 02.01.01:
 | Basic Flow | User logged on in mode Rider. Sees screen of open requests, listing their status. |
 
 US 08.02.01: 
+
 | Description | Rider wishes to see requests made while offline. |
 | Actors | Main user Rider. |
 | Goal | See list of requests made while lacking a wifi connection. |
 | Hard and fast answer | Store all requests on disk. Completed, cancelled, open, etc. 
 
 US 08.03.01:
+
 | Description | Rider makes a new request while lacking WIFI. |
 | Actors | Main user Rider |
 | Goal | Request made and pending WIFI connection |
