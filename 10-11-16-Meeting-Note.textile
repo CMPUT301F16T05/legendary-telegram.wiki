@@ -14,5 +14,5 @@ Done & TO DO
 * Tom & Tony (Blocker): Release Plan ...(Something I can't really recognize)
 * Randy: Driver Story 
          Will fix it and do the test cases.
-* Daniel: User Profile 
+* Daniel: User Profile
           Will do the User Profile test cases and Rider and User Profile test code.
