@@ -8,23 +8,23 @@ Also, should probably have "mini" user classes for potential customers/buyers (R
 US 01.01.01 and 10.01.01:
 
 | Description | Rider creates ride request between two locations, possibly specifying by geo locations |
-| Actors | Main rider user. |
+| Actors | Rider |
 | Goal | Create new ride request to operate on/observe |
 | Preconditions | User logged on in mode "Rider" |
 | Post conditions | New ride request visible in GUI to use. |
-| Basic Flow | Launch app in Rider mode, begin creating new request.
- IF "connected" to WIFI, allow user to specify locations via geo-map or by textual input of addresses
- IF NOT "connected" to WIFI, restrict input to only textual input of addresses. |
-| Exceptions | No WIFI, therefore unable to post request. App will attempt to post request once WIFI access has been restored. Notification will be given to user. |
+| Basic Flow | 1. Begin creating new request
+ 2. Rider enters start and end locations of route using map/text fields
+ 3. Rider creates request. |
+| Exceptions | 2. No WIFI, therefore unable to post request. App will attempt to post request once WIFI access has been restored. Notification will be given to user. Rider will also be restricted to using text fields.+ |
 
 US 01.02.01:
 
 | Description | Rider is able to view current open requests |
-| Actors | Main rider user |
+| Actors | Rider |
 | Goal | Check open requests |
 | Preconditions | User logged on in mode "Rider" |
 | Post conditions | Able to view list of open requests |
-| Basic Flow | Launch app in Rider mode, the screen that pops up with display a list of open requests created. If there are no open requests, nothing except the settings and button for making new requests will be shown. |
+| Basic Flow | If there are open requests, they will be displayed. |
 
 US 01.03.01:
 
