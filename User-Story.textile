@@ -24,7 +24,7 @@ US 03.02.01
 | Actors | All users |
 | Goal | Successfully change the information shown in "My Profile" |
 | Trigger | User wants to change the information that is wrong or not available |
-| Preconditions | User logs in and enter "My Profile" page in the main menu |
+| Preconditions | User logs in and enters "My Profile" page in the main menu |
 | Post conditions | The information in "My Profile" shown to users has changed and saved |
 | Basic Flow | 1. Users log in
                2. enter "My Profile" page which can be found in the menu
