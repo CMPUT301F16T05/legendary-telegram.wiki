@@ -38,7 +38,7 @@ US 03.03.01
 | Actors | All users |
 | Goal | Get the contact information of the person they want to contact with |
 | Trigger | Rider views the information of drivers who accpet his request; driver views the information of rider of his accepted request |
-| Preconditions | There is an existing request between the rider and drivers |
+| Preconditions | There is an existing request between the rider and drivers, and entering in the page of riders/drivers list |
 | Post conditions | Rider and Driver can get the contact information of each other |
 | Basic Flow | 1. Choose the Driver/Rider 
 	       2. the contact information shown on the screen |
