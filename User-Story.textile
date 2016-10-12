@@ -43,4 +43,4 @@ US 03.03.01
 | Basic Flow | 1. Choose the Driver/Rider 
 	       2. the contact information shown on the screen |
 | Exceptions ||
-| Related | <optional: list of related artifacts> |
+| Related | US 01.05.01  US 05.02.01<optional: list of related artifacts> |
