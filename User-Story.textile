@@ -42,5 +42,5 @@ US 03.03.01
 | Post conditions | Rider and Driver can get the contact information of each other |
 | Basic Flow | 1. Choose the Driver/Rider 
 	       2. the contact information shown on the screen |
-| Exceptions | <things that could go wrong, HOW you will handle it> |
+| Exceptions ||
 | Related | <optional: list of related artifacts> |
