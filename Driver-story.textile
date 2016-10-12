@@ -1,0 +1,83 @@
+all tests should be done with controlled test users and jobs
+
+Design questions:
+
+	real time updating for job list?
+
+	if not, then what interval to use (suggest 30-60 seconds)
+
+	acks are a guaranteed interrupt, should it proc a refresh as well?
+
+US 04.01.01
+
+| Description | Driver would like to filter available jobs by geo location |
+| Actors | Driver |
+| Goal | Filter available jobs by certain criteria |
+| Trigger | Driver selects the geo location filter |
+| Preconditions | Driver is looking at available jobs |
+| Post conditions | Driver has a filtered list |
+| Basic Flow | 1. Driver selects the geo location filter
+               2. Driver is given a prompt to choose coordinates
+               3. Driver confirms selection
+               4. App filters available jobs to match selection|
+| Exceptions | 2. Driver selects invalid coordinates:
+                  Driver is informed and prompted to choose new coordinates|
+
+US 04.02.01
+
+| Description | Driver would like to filter available jobs by keyword |
+| Actors | Driver |
+| Goal | Filter available jobs by certain criteria |
+| Trigger | Driver selects the keyword filter |
+| Preconditions | Driver is looking at available jobs |
+| Post conditions | Driver has a filtered list |
+| Basic Flow | 1. Driver selects the keyword filter
+               2. Driver is given a prompt to choose keyword and category
+               3. Driver confirms selection
+               4. App filters available jobs to match selection|
+| Exceptions | 2. Driver enters invalid keyword for category:
+                  Driver is informed and prompted to choose new keyword and/or category|
+
+US 05.01.01
+
+| Description | Driver would like to inform rider that their job has been accepted  |
+| Actors | Driver, Rider |
+| Goal | Rider is shown that a Driver is interested in their job |
+| Trigger | Driver selects a job from the available list |
+| Preconditions | Driver is looking at available jobs |
+| Post conditions | Driver has sent out an acceptance notice to Rider |
+| Basic Flow | 1. Driver selects a job from the available list
+               2. Driver confirms selection
+               3. Driver is notified that the Rider will be notified of their acceptance|
+| Exceptions | 3. Driver is offline:
+                  Driver is informed and told that their acceptance will be sent when connection is reestablished|
+
+US 05.01.02
+
+| Description | Driver would like to view a list of accepted and pending jobs |
+| Actors | Driver |
+| Goal | Driver can see their accepted and pending job list |
+| Trigger | Driver selects the option to view accepted and pending jobs |
+| Preconditions | Driver is looking at available jobs |
+| Post conditions | Driver has knowledge of their accepted and pending jobs |
+| Basic Flow | 1. Driver selects the option to view accepted and pending jobs
+               2. App switches view to the one for viewing accepted and pending jobs|
+| Exceptions | 2. Driver is offline:
+                  Driver is notified and view will show the last updated information|
+
+US 05.01.03, see US 05.01.02
+
+US 05.01.04
+
+| Description | Driver is given a notification that a Rider has accepted their acceptance |
+| Actors | Driver, Rider |
+| Goal | Driver is notified that they have work to do |
+| Trigger | Rider chooses this Driver as their Driver |
+| Preconditions | Driver has sent an acceptance to the Rider |
+| Post conditions | Driver is notified that they have work to do |
+| Basic Flow | 1. Rider confirms the Drivers confirmation
+               2. Driver is given an alert that a Rider has confirmed their confirmation |
+| Exceptions | 1. Rider is offline:
+                  Rider is notified that they are offline. Confirmation will be set when connection resumes
+               2. Driver is offline:
+                  Driver is NOT notified that they are offline. Alert will be given when connection resumes |
