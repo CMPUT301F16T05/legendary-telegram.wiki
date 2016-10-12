@@ -34,10 +34,10 @@ US 01.03.01:
 | Trigger | External Driver user has accepted main Rider user's request |
 | Preconditions | Both user's must be logged on, and have an internet connection. The Rider must have made a request visible to the Driver and the Driver must have chosen to accept it. |
 | Post conditions | Rider committed to Driver's services; Driver receives confirmation of acceptance. |
-| Basic Flow | Rider logs in, creates request
- Posted request is visible to Driver who accepts
- App notifies Rider who chooses to accept the offer from the Driver
- Confirmation is sent to the Driver |
+| Basic Flow | 1. Rider logs in, creates request
+ 2. Posted request is visible to Driver who accepts
+ 3. App notifies Rider who chooses to accept the offer from the Driver
+ 4. Confirmation is sent to the Driver |
 | Exceptions | 1. Rider loses WIFI between seeing notification and accepting. App notifies that they will have to try again once they have WIFI.
  2. Driver does not received confirmation due to lack of WIFI. A timeout by the user will warn them. |
 
@@ -49,8 +49,11 @@ US 01.04.01:
 | Trigger | Desire to cancel request. |
 | Preconditions | There must be an exiting, open request. |
 | Post conditions | Request no longer open, no longer visible to user, potential Driver's notified of cancellation. |
-| Basic Flow | User logs on as Rider. Performs actions to cancel an existing open request. Request disappears. App sends information of cancellation to Driver's. |
-| Exceptions | No WIFI at time of cancelation. In which case offers from Driver's will be handled by keeping a log of cancelled requests and sending them back a message regarding the cancellation. |
+| Basic Flow | 1. User logs on as Rider. 
+2. Rider performs actions to cancel an existing open request. 
+3. Request disappears. 
+4. App sends information of cancellation to Driver's. |
+| Exceptions | 2. No WIFI at time of cancelation. In which case offers from Driver's will be handled by keeping a log of cancelled requests and sending them back a message regarding the cancellation. |
 
 US 01.05.01:
 
@@ -92,7 +95,9 @@ US 01.08.01:
 | Trigger | Request made by user accepted by Driver(s) |
 | Preconditions | At least one Driver has had to accept a request. |
 | Post conditions | Rider picks a Driver from a possible group Drivers(s). |
-| Basic Flow | Rider clicks on open request that has been accepted by at least one Driver. New screen pops up showing request with all accepting Drivers. User is allowed to pick from them based on contact info/price estimates given by their confirmations. |
+| Basic Flow | 1. Rider clicks on open request that has been accepted by at least one Driver. 
+2. New screen pops up showing request with all accepting Drivers. 
+3. User is allowed to pick from them based on contact info/price estimates given by their confirmations. |
 
 US 02.01.01:
 
@@ -101,14 +106,15 @@ US 02.01.01:
 | Goal | Check status of request. |
 | Preconditions | Rider has made an open request. |
 | Post conditions | Rider checks status of open Request. |
-| Basic Flow | User logged on in mode Rider. Sees screen of open requests, listing their status. |
+| Basic Flow | 1. User logged on in mode Rider. 
+2. Sees screen of open requests, listing their status. |
 
 US 08.02.01: 
 
 | Description | Rider wishes to see requests made while offline. |
 | Actors | Main user Rider. |
 | Goal | See list of requests made while lacking a wifi connection. |
-| Hard and fast answer | Store all requests on disk. Completed, cancelled, open, etc. 
+| Hard and fast answer | Store all requests on disk. Completed, cancelled, open, etc. |
 
 US 08.03.01:
 
@@ -118,5 +124,7 @@ US 08.03.01:
 | Trigger | User logged on as Rider, creating request, but with no connection. |
 | Preconditions | No WIFI connection |
 | Post conditions | Request made, user notified that no wifi means no Driver's will see it. Told that the app will attempt to repost when Wifi is established. |
-| Basic Flow | User creates request while not having a WIFI connection. App realizes this and posts notification about no wifi connection. Says it will try to post it again when there is a connection. |
+| Basic Flow | 1. User creates request while not having a WIFI connection. 
+2. App realizes this and posts notification about no wifi connection. 
+3. Says it will try to post it again when there is a connection. |
 | Exceptions | Lack of WIFI connection goes on for a very long time (1hr or more?), draining battery life. Possible solution would be to send additional notifications asking if the request is necessary or if they can delete it. |
