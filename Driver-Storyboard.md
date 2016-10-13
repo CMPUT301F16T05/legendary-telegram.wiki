@@ -1,0 +1,11 @@
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver1.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver2.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver3.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver4.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver5.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver6.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver7.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver8.png)
+After waiting for a bit you would hopefully be accepted by the Rider. 
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver9.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Driver10.png)
