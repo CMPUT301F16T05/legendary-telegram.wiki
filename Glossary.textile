@@ -11,6 +11,10 @@ Rider - A person who wishes to go from one location to another and is willing to
 
 Request - A Rider's stated travel objective; to go from one point to another. 
 
+Geo Location - Refers to an area specified on a map. 
+
+Keyword - A specific word used for sorting between many different available options, narrowing them down.
+
 Connected, Wifi, etc - The ability for the application to communicate with other instances of itself on other machines/servers using the internet. 
 
 Licensed under GPL 3.0
