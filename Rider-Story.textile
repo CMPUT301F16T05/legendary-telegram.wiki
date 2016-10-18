@@ -68,14 +68,14 @@ US 01.05.01:
 
 US 01.06.01:
 
-| Description | Rider wants to see an estimate of travel fee from Driver. |
-| Actors | Main user Rider and external user Driver |
+| Description | Rider wants to see an estimate of travel fee. |
+| Actors | Main user Rider. |
 | Goal | Rider would see estimate of travel fare. |
-| Trigger | Likely the Driver would input a cost as they accept the request. |
-| Preconditions | Rider has created a request visible to Driver and Driver is accepting it. |
-| Post conditions | When Rider is notified of Driver's acceptance they also see a cost estimate. |
-| Basic Flow | Driver begins to accept Rider's request and possibly attaches an estimate cost with acceptance. |
-| Exceptions | Driver did not attach a fee: Rider won't see it, will have to phone/email. |
+| Trigger | Rider creating a valid request |
+| Preconditions | Rider has created a valid request |
+| Post conditions | Created request includes generated fee estimate. |
+| Basic Flow | Rider creates request from point a to point b. System uses coordinates to generate cost estimate. |
+| Exceptions | No connection: App will try to generate estimate when connection re-established. |
 
 US 01.07.01:
 
