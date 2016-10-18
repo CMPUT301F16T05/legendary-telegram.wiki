@@ -9,7 +9,20 @@ Driver - A person with a vehicle, offering rides from one location to another, a
 
 Rider - A person who wishes to go from one location to another and is willing to pay a price.
 
-Request - A Rider's stated travel objective; to go from one point to another. 
+Request - A Rider's stated travel objective; to go from one point to another. Any request can take on the following states:
+* Open - Follows creation, the request has been created and is being posted to other users.
+* Pending - Like open, but due to a lack of connection, it cannot be seen by external users.
+* Accepted - A Driver (1 or more) has chosen to take on the request. 
+* Committed - The Rider has confirmed the acceptance of a Driver and is awaiting pickup/in transit.
+* Completed - After the Request has been committed and the Rider transported according to the coordinates in the request, they can pay the Driver and this stage is reached. The request is logged but no longer visible as an open request.
+* Cancelled - For whatever reason, the Rider is no longer in need of the Request and has chosen to close (terminate it) before it could be completed. 
+
+
+Accept A Request - An action a Driver takes where they choose a given request and decide they are willing to execute (transport the Rider from point A to point B) it. Accepting a request does not guarantee the Driver the request, the Rider must then commit to it.
+
+Commit to a Request - When an open request has 1 or more Drivers, the Rider responsible for the request decides which Driver they want to be transported by and commits to that Driver. 
+
+Complete a Request - After a Rider has created a Request, a Driver has accepted it, and the Rider has then committed to it, the Rider will be driven by the Driver from Point A to Point B specified in the Request. This marks the end of the request and thus it's completion. At this time the Rider pays the Driver. 
 
 Geo Location - Refers to a set of coordinates specified on a map. Could be referenced by street name, etc.  
 
