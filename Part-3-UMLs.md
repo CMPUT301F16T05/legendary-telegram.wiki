@@ -8,5 +8,5 @@
 
 
 
-**Activities and their Controllers**
+**Activities and their Controllers (Open image in new tab)**
 ![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/ViewsControllers.png)
