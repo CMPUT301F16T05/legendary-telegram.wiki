@@ -1,4 +1,4 @@
-**NOT ALL DONE ACCORDING TO SPEC. THESE AND THE STORYBOARDS MUST BE EDITED WHEN TIME PERMITS. **
+**NOT ALL DONE ACCORDING TO SPEC. THESE AND THE STORYBOARDS MUST BE EDITED WHEN TIME PERMITS.**
 
 Login Activity Screen. For use as is. 
 ![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Login.png)
