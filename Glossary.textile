@@ -3,11 +3,13 @@ Glossary of Project Terms
 
 Our Objective - To create an Android application that will allow users to communicate and setup ride sharing between one another, something similar to Uber. 
 
-User - People using the app can be a Driver one day or a Rider another. "User" is a simple way to describe their information that is not subject to change whether a Driver or Rider.
+User - People using the app can take the role of a Rider or Driver. "User" is a simple way to describe their information that is not subject to change whether a Driver or Rider.
 
 Driver - A person with a vehicle, offering rides from one location to another, at a price.
 
 Rider - A person who wishes to go from one location to another and is willing to pay a price.
+
+"Rider or Driver" - Once logged in, the user can choose to look for Requests or to Make Request. The former designates an implicit choice to be a Driver, to taxi people from one location to another. The latter designates an implicit choice to be a Rider, to ask for and be taxied from one location to another. 
 
 Request - A Rider's stated travel objective; to go from one point to another. Any request can take on the following states:
 * Open - Follows creation, the request has been created and is being posted to other users.
@@ -24,10 +26,10 @@ Commit to a Request - When an open request has 1 or more Drivers, the Rider resp
 
 Complete a Request - After a Rider has created a Request, a Driver has accepted it, and the Rider has then committed to it, the Rider will be driven by the Driver from Point A to Point B specified in the Request. This marks the end of the request and thus it's completion. At this time the Rider pays the Driver. 
 
-Geo Location - Refers to a set of coordinates specified on a map. Could be referenced by street name, etc.  
+Geo Location - Refers to an area specified by a latitude/longitude coordinate pair. 
 
 Keyword - A specific word used for sorting between many different available options, narrowing them down.
 
-Connected, Wifi, etc - The ability for the application to communicate with other instances of itself on other machines/servers using the internet. 
+Connected, Wifi - The app is considered connected when the device it is running on has access to the internet or more specifically the ability to send/receive data from the hosting server via ElasticSearch. Without this connection, requests cannot be posted to the server, and therefore other clients on different devices cannot access them. 
 
 Licensed under GPL 3.0
