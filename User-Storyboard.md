@@ -1,4 +1,4 @@
-![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/User1.png)
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Rider1.png)
 ![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/User2.png)
 ![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/User3.png)
 ![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/User4.png)
