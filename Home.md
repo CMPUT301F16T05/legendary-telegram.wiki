@@ -1,24 +1,8 @@
-**Rest. Don't look at this till after the Midterm!!!!!**
+Task 1: Put gradle files in branch so everyone can use. Done.
+Task 2: Delete Password stuff from Wiki and code .xml and .class files. Done
 
-Eddie: Did look at UML -> Some controller issues. No detailed feedback till next week.
+Next group meeting: Saturday at 1PM at the Cohort.
 
-Randy: Attended meetings.
-
-Keith: Hosted meetings. Made UML. 
-Wants to create XMLs for project activities
-
-Tom: Came to meetings.
-
-Daniel: Learn more about ESearch and map API.
-
-Tony: Meeting, UML.
-
-Let's use OSM not Google API. Google API involves you to know it beforehand. We don't. It's not a bother. 
-
-[SRomansky's Code](https://github.com/SRomansky/osmdroidLab8)
-
-Recommended Course of Action: Unassigned issues in GIT. Big requirements for Part 4, post as issues, divided up unassigned. 
-
-
+Will put some comments in the .class files so you know what goes where. 
 
 
