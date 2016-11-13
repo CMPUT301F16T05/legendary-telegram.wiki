@@ -1,14 +1,14 @@
 ###Release Plan   
 For Project Part 4:   
 [Rider Story](https://github.com/CMPUT301F16T05/legendary-telegram/wiki/Rider-Story):   
-- [1] US 01.01.01 and 10.01.01 - Locations request by geo-location  
+- [x] US 01.01.01 and 10.01.01 - Locations request by geo-location  
 - [ ] US 01.03.01 - Notification when request being accepted   
 - [ ] US 01.06.01 - Estimate fee to Driver   
 - [ ] US 01.07.01 - Request Completions and Payment   
 - [ ] US 01.08.01 - List of Drivers' acceptances   
 
 [Driver Story](https://github.com/CMPUT301F16T05/legendary-telegram/wiki/Driver-story):   
-- [1] US 04.01.01 - Find available jobs by geo-location   
+- [x] US 04.01.01 - Find available jobs by geo-location   
 - [ ] US 04.02.01 - Find available jobs by keyword   
 - [ ] US 05.01.01 - Inform Rider that the request is accepted   
 - [ ] US 05.01.02 & US 05.01.03 - List of pending and accepted jobs   
