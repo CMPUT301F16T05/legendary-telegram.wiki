@@ -59,11 +59,11 @@ US 01.05.01:
 
 | Description | Main user Rider wants to contact external user Driver via phone or email |
 | Actors | Main user Rider and external user Driver |
-| Goal | Rider wishes to see Driver's email and phone information |
+| Goal | Rider wishes to contact Driver |
 | Trigger | A normal function of the Request setup procedure. |
 | Preconditions | Request created by Rider. Request then accepted by Driver. |
-| Post conditions | Driver's info visible for Rider. Therefore accessible and usable. |
-| Basic Flow | When Driver sends acceptance to Request, contact info will be packaged along with it. User will see this info as they are notified of their potential Driver. Rider can then contact Driver using these fields on the app by clicking the field. The App will pass this information the Operating System which will pick another App to perform the phone call/write the email on. |
+| Post conditions | Rider is contacting Driver. |
+| Basic Flow | When Driver sends acceptance to Request, contact info will be packaged along with it. This information is hidden in the request and not displayed to the Rider but is otherwise accessible to the program. Rider can then contact Driver using these fields on the app by clicking the field. The App will pass this information the Operating System which will pick another App to perform the phone call/write the email on. |
 | Exceptions | No info from Driver. Likely solutions are to simply say "N/A" (Default if Driver never filled out contact info) or not allow a Driver to accept requests without valid contact info. |
 
 US 01.06.01:
