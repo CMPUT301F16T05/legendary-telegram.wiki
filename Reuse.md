@@ -1,4 +1,4 @@
-Note: All libraries (aside from Google Maps and ElasticSearch) exist as Apache 2.0 or Eclipse 1.0 open source projects. Google Maps terms of free usage state that the implementation must provide free access to users with no paywall involved.
+Note: All libraries (aside from Google Maps) exist as Apache 2.0 or Eclipse 1.0 open source projects. Google Maps terms of free usage state that the implementation must provide free access to users with no paywall involved.
 
 # The following libraries were used in the creation of the project:
 JestDroid
