@@ -1,8 +1,6 @@
-Task 1: Put gradle files in branch so everyone can use. Done.
-Task 2: Delete Password stuff from Wiki and code .xml and .class files. Done
+Meeting on Saturday, 1PM as usual. Based on what happens we may also have a meeting on Sunday.
 
-Next group meeting: Saturday at 1PM at the Cohort.
+Right now we need to work on stitching things together better and also implementing requirements.
+Namely, drawing the map and bugging ElasticSearch. 
 
-Will put some comments in the .class files so you know what goes where. 
-
-
+For getting ClipArt for the app, go here: https://openclipart.org/
