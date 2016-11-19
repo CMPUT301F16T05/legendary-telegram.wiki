@@ -34,5 +34,3 @@ For Project Part 5:
 - [ ] US 08.04.01 - Send acceptation to Rider once connected to Wifi   
 - [ ] US 04.02.01 - Find available jobs by keyword   
 - [ ] US 05.01.01 - Inform Rider that the request is accepted   
-- [ ] US 04.02.01 - Find available jobs by keyword   
-- [ ] US 05.01.01 - Inform Rider that the request is accepted   
