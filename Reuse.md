@@ -49,3 +49,7 @@ Moving points around a map
 
 http://stackoverflow.com/questions/30067228/onmarkerdraglistener-for-marker-position-along-associated-circles-google-maps-an
 
+EditText in dialogue box
+
+http://stackoverflow.com/questions/10903754/input-text-dialog-android
+
