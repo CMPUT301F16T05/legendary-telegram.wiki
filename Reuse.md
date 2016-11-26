@@ -53,3 +53,5 @@ EditText in dialogue box
 
 http://stackoverflow.com/questions/10903754/input-text-dialog-android
 
+# The following was used to record the videos for the Project:
+http://icecreamapps.com/Screen-Recorder/
