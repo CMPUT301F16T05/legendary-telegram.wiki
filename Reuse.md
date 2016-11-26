@@ -53,5 +53,9 @@ EditText in dialogue box
 
 http://stackoverflow.com/questions/10903754/input-text-dialog-android
 
+Concatenating Two String[] Objects
+
+http://stackoverflow.com/questions/80476/how-can-i-concatenate-two-arrays-in-java
+
 # The following was used to record the videos for the Project:
 http://icecreamapps.com/Screen-Recorder/
