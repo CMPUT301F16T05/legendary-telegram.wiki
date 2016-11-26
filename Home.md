@@ -4,3 +4,9 @@ Right now we need to work on stitching things together better and also implement
 Namely, drawing the map and bugging ElasticSearch. 
 
 For getting ClipArt for the app, go here: https://openclipart.org/
+
+Videos for the Project:
+
+Rider/Driver Interaction on Two Separate Machines:
+[https://archive.org/details/LTBackups_Rider](https://archive.org/details/LTBackups_Rider) (Must if watching both side-by-side)
+[https://archive.org/details/LTBackups_Driver](https://archive.org/details/LTBackups_Driver) 
