@@ -24,7 +24,7 @@ For Project Part 4:
 For Project Part 5:   
 [Rider Story](https://github.com/CMPUT301F16T05/legendary-telegram/wiki/Rider-Story):    
 - [x] US 08.02.01 - View request made while offline   
-- [ ] US 08.03.01 - Made request offline and send if get connected to Wifi   
+- [x] US 08.03.01 - Made request offline and send if get connected to Wifi   
 - [x] US 01.07.01 - Request Completions and Payment  
 - [x] US 01.03.01 - Notification when request being accepted   
 - [x] US 01.09.01 -  Should see a description of the driver's vehicle.    
@@ -32,7 +32,7 @@ For Project Part 5:
 [Driver Story](https://github.com/CMPUT301F16T05/legendary-telegram/wiki/Driver-story):   
 - [x] US 10.02.01 - View request start and end geo-location on map   
 - [x] US 08.01.01 - View accepted requests offline   
-- [ ] US 08.04.01 - Send acceptation to Rider once connected to Wifi   
+- [x] US 08.04.01 - Send acceptation to Rider once connected to Wifi   
 - [ ] US 04.02.01 - Find available jobs by keyword   
 - [x] US 05.01.01 - Inform Rider that the request is accepted   
 - [x] US 03.04.01 - Provides car details.      
