@@ -10,3 +10,5 @@ Rider/Driver Interaction on Two Separate Machines:
 
 User Functionality:
 * [https://archive.org/details/UserFunctionality](https://archive.org/details/UserFunctionality)
+
+Note: The background picture for the log in screen has since been removed. 
