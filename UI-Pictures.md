@@ -1,4 +1,4 @@
-**NOT ALL DONE ACCORDING TO SPEC. THESE AND THE STORYBOARDS MUST BE EDITED WHEN TIME PERMITS.**
+**NOT ALL DONE ACCORDING TO SPEC. DESIGN CHANGED AS APP REQUIREMENTS/LIMITATIONS WERE IMPLEMENTED OR REALIZED.**
 
 Login Activity Screen. For use as is. 
 ![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Login.png)
@@ -17,3 +17,6 @@ Contact Screen for Riders and Drivers.
 
 Profile Screen
 ![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Profile.png)
+
+**Part 5 Filter Screen:**
+![](https://github.com/CMPUT301F16T05/legendary-telegram/blob/master/docs/Storyboard%20Pictures/Filter.png)
