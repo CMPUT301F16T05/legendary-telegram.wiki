@@ -1,6 +1,6 @@
 Creating this page since we don't really need separate weeks of meeting notes hogging up the Wiki. 
 
-10 11 16 Meeting Notes:
+**10 11 16 Meeting Notes:**
 Here are the meeting notes Eddie gave us on 10/11/16. In point form:
 * Test cases: Just need the tests, no need for the backbone. don't bother with the activity task.
 * Release plan: Use cases, not stories. (Part 4 & Part 5)
@@ -20,7 +20,7 @@ Done & TO DO
 * Daniel: User Profile
           Will do the User Profile test cases and Rider and User Profile test code.
 
-11 1 16 Meeting Notes:
+**11 1 16 Meeting Notes:**
 Task 1: Put gradle files in branch so everyone can use. Done.
 Task 2: Delete Password stuff from Wiki and code .xml and .class files. Done
 
@@ -28,7 +28,7 @@ Next group meeting: Saturday at 1PM at the Cohort.
 
 Will put some comments in the .class files so you know what goes where. 
 
-10 18 16 Meeting Notes:
+**10 18 16 Meeting Notes:**
 * UMLs, have as little as possible whilst still covering all that is necessary.
 * Class Diagrams only needed. 
 * Skimp on setters/getters/unnecessary functions. 
@@ -36,10 +36,10 @@ Will put some comments in the .class files so you know what goes where.
 * If you see a lot of data bundled in a class, consider breaking it up.
 
 Meeting times:
-Friday as your last class ends at the ENGG Cohort (11029 90 Ave NW)
+Friday as your last class ends at the ENGG Cohort
 Sunday at a specified time. 
 
-10 25 16 Meeting Notes:
+**10 25 16 Meeting Notes:**
 **Rest. Don't look at this till after the Midterm!!!!!**
 
 Eddie: Did look at UML -> Some controller issues. No detailed feedback till next week.
@@ -61,7 +61,7 @@ Let's use OSM not Google API. Google API involves you to know it beforehand. We 
 
 Recommended Course of Action: Unassigned issues in GIT. Big requirements for Part 4, post as issues, divided up unassigned. 
 
-10 4 16 Meeting Notes:
+**10 4 16 Meeting Notes:**
 Here are the meeting notes Ali (subbing for Eddie) gave us on 10/4/16.
 In point form:
 * We need a way to communicate between each other. I just sent out an email to everyone with everyone's phone numbers and emails. 
