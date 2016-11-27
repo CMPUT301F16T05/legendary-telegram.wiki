@@ -1,11 +1,7 @@
-Meeting on Saturday, 1PM as usual. Based on what happens we may also have a meeting on Sunday.
-
-Right now we need to work on stitching things together better and also implementing requirements.
-Namely, drawing the map and bugging ElasticSearch. 
-
-For getting ClipArt for the app, go here: https://openclipart.org/
-
 Videos for the Project:
+
+PROMOTIONAL! Demonstrates requirements added for Part 5 including filters, keywords, route-drawing, etc:
+* [https://archive.org/details/LTPromotional](https://archive.org/details/LTPromotional)
 
 Rider/Driver Interaction on Two Separate Machines:
 * [https://archive.org/details/LTBackups_Rider](https://archive.org/details/LTBackups_Rider)
