@@ -33,9 +33,21 @@ For Project Part 5:
 - [x] US 10.02.01 - View request start and end geo-location on map   
 - [x] US 08.01.01 - View accepted requests offline   
 - [x] US 08.04.01 - Send acceptation to Rider once connected to Wifi   
-- [ ] US 04.02.01 - Find available jobs by keyword   
+- [x] US 04.02.01 - Find available jobs by keyword   
 - [x] US 05.01.01 - Inform Rider that the request is accepted   
 - [x] US 03.04.01 - Provides car details.      
-- [ ] US 04.03.01 - Be able filter request searches by price per KM and price      
-- [ ] US 04.04.01 - See the addresses of the requests     
-- [x] US 04.05.01 - Search by address or nearby an address.      
+- [x] US 04.03.01 - Be able filter request searches by price per KM and price      
+- [x] US 04.04.01 - See the addresses of the requests     
+- [x] US 04.05.01 - Search by address or nearby an address.   
+
+***
+
+Potential User Stories for Project Part 6 (Theoretical):
+- [] US 10.03.01 - As a Driver, I should be able to see how close I am to a Request.
+- [] US 01.12.01 - As a Rider, I want the estimated costs of my Requests to be calculated based on shortest distance given by the route.
+- [] US 02.02.01 - As a Rider or Driver, I want the process of refreshing my requests to be faster.
+- [] US 01.03.02 - As a Rider, I want to be notified if my request is accepted _and I want this notification to be in the form of a drop down notification._
+- [] US 01.13.01 - As a Rider, I want to include my preferred method of payment in a Request.
+- [] US 03.05.01 - As a Driver, I want to include the number of available seats in my vehicle in my profile.
+- [] US 01.14.01 - As a Rider, I want to see the number of available seats in a Driver's vehicle. 
+- [] US 01.15.01 - As a Rider, I want to be able to set a custom price to a request upon creation. 
