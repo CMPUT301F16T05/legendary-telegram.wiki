@@ -128,3 +128,16 @@ US 08.03.01:
 2. App realizes this and posts notification about no wifi connection. 
 3. Says it will try to post it again when there is a connection. |
 | Exceptions | Lack of WIFI connection goes on for a very long time (1hr or more?), draining battery life. Possible solution would be to send additional notifications asking if the request is necessary or if they can delete it. |
+
+US 01.09.01:
+
+| Description | As a Rider, I should see a description of the Driver's Vehicle. |
+| Actors | Main user Rider |
+| Goal | Driver is capable of reading a description of a potential Driver's vehicle. |
+| Trigger | Rider clicks on an open request that has at least one Driver. |
+| Preconditions | Request made, at least one Driver has accepted and the Rider's client has been updated with the information. |
+| Post conditions | Request status screen loads with Rider seeing Driver's vehicle. |
+| Basic Flow | 1. Rider logs in, sees request with at least one Driver.
+2. Rider clicks Request 
+3. New activity screen loads, vehicle description available. |
+| Exceptions | 1. Driver searched for Request, then edited their user profile information to remove vehicle field, then accepted. |
