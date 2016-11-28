@@ -57,5 +57,9 @@ Concatenating Two String[] Objects
 
 http://stackoverflow.com/questions/80476/how-can-i-concatenate-two-arrays-in-java
 
+Show the zoom button on the map
+
+http://stackoverflow.com/questions/17412882/positioning-google-maps-v2-zoom-in-controls-in-android 
+
 # The following was used to record the videos for the Project:
 http://icecreamapps.com/Screen-Recorder/
