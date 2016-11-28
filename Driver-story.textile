@@ -81,3 +81,48 @@ US 05.01.04
                   Rider is notified that they are offline. Confirmation will be set when connection resumes
                2. Driver is offline:
                   Driver is NOT notified that they are offline. Alert will be given when connection resumes |
+
+US 03.04.01
+
+| Description | Driver is able to add description of their vehicle. |
+| Actors | Driver |
+| Goal | Description of vehicle added to profile; visible to Rider's of accepted Requests. |
+| Trigger | Driver opens user profile activity. |
+| Preconditions | Driver has working User account on client device. |
+| Post conditions | All Requests accepted from this point forward contain the description of the vehicle. |
+| Basic Flow | 1. Driver opens up User Profile Activity.
+               2. Driver enters vehicle description into field and clicks the edit button. |
+
+US 04.03.01
+
+| Description | Driver should be able to filter Requests by price per KM and price. |
+| Actors | Driver |
+| Goal | Requests searched for are filtered by price per KM or total price. |
+| Trigger | Driver enters filter activity. |
+| Preconditions | Driver has valid info to search for request (vehicle description), enters filter activity from maps activity. |
+| Post conditions | List of found requests contain price or price per km fitting within the bounds of the filter. |
+| Basic Flow | 1. Driver looks at map to search for Requests.
+               2. Driver places search pin in chosen location.
+               3. Driver clicks filter button.
+               4. Driver enters desired filter information, and clicks the search button |
+
+US 04.04.01
+
+| Description | Driver sees address of Request. |
+| Actors | Driver |
+| Goal | Driver is able to see start and end addresses of Request. |
+| Trigger | Driver clicks on a request they have searched for. |
+| Preconditions | Driver has searched for and found Requests. |
+| Post conditions | Driver knows addresses of start and end locations. |
+| Basic Flow | 1. Driver clicks on a Request they have searched for.
+               2. Following screen displays addresses of the Requests. |
+
+US 04.05.01
+
+| Description | Driver searches based on Address |
+| Actors | Driver |
+| Goal | Driver is able to search for Requests based on addresses. |
+| Basic Flow | 1. Driver enters map screen for searching for Requests.
+               2. Driver enters address where they wish to look into search field and clicks "Search"
+               3. Cursor pin moves to Search location. Driver hits "Ok"
+               4. Screen displaying search results displays Requests found near the area. |
