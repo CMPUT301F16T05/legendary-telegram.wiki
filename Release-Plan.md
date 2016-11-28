@@ -22,6 +22,9 @@ For Project Part 4:
 ***
 
 For Project Part 5:   
+
+**Requirements Cluster 2 was chosen to be implemented.**
+
 [Rider Story](https://github.com/CMPUT301F16T05/legendary-telegram/wiki/Rider-Story):    
 - [x] US 08.02.01 - View request made while offline   
 - [x] US 08.03.01 - Made request offline and send if get connected to Wifi   
