@@ -64,6 +64,7 @@ http://stackoverflow.com/questions/16598169/changing-colour-of-markers-google-ma
 Get URL output in the background
 
 http://stackoverflow.com/questions/6343166/how-to-fix-android-os-networkonmainthreadexception/6343299#6343299
+http://stackoverflow.com/questions/16624788/wait-for-a-thread-before-continue-on-android
 
 EditText in dialogue box
 
