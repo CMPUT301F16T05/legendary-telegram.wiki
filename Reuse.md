@@ -49,6 +49,18 @@ Moving points around a map
 
 http://stackoverflow.com/questions/30067228/onmarkerdraglistener-for-marker-position-along-associated-circles-google-maps-an
 
+Parse JSON file
+
+http://stackoverflow.com/questions/7237290/json-parsing-of-google-maps-api-in-android-app
+
+Move map camera in contact screen
+
+http://stackoverflow.com/questions/25231949/add-bounds-to-map-to-avoid-swiping-outside-a-certain-region/30497039#30497039
+
+Add marker color in the map
+
+http://stackoverflow.com/questions/16598169/changing-colour-of-markers-google-map-v2-android
+
 EditText in dialogue box
 
 http://stackoverflow.com/questions/10903754/input-text-dialog-android
