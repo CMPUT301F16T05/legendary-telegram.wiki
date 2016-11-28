@@ -10,9 +10,9 @@ US 03.01.01
 | Post conditions | User gets an account with a unique username and can log in the app by entering his username and                       password |
 | Basic Flow | 1. user opens the app
                2. enter "Create an account" page
-               3. input the username and check if it is available
-               4. after input all the other information, input the verify code in the email
-               5. use the username and password to log in|
+               3. input the username and possibly check if it's available.
+               4. after input all the other information, click the create button.
+               5. New user is either created or rejected with information as to what was wrong. |
 | Exceptions | 1. the username has been used:
                   show a note next to the textbox, "The username has been used", and the user should use another one
                2. the phone number and email are not in the correct form:
