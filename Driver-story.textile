@@ -1,13 +1,5 @@
 all tests should be done with controlled test users and jobs
 
-Design questions:
-
-	real time updating for job list?
-
-	if not, then what interval to use (suggest 30-60 seconds)
-
-	acks are a guaranteed interrupt, should it proc a refresh as well?
-
 US 04.01.01
 
 | Description | Driver would like to filter available jobs by geo location |
@@ -20,8 +12,6 @@ US 04.01.01
                2. Driver is given a prompt to choose coordinates
                3. Driver confirms selection
                4. App filters available jobs to match selection|
-| Exceptions | 2. Driver selects invalid coordinates:
-                  Driver is informed and prompted to choose new coordinates|
 
 US 04.02.01
 
@@ -35,8 +25,6 @@ US 04.02.01
                2. Driver is given a prompt to choose keyword and category
                3. Driver confirms selection
                4. App filters available jobs to match selection|
-| Exceptions | 2. Driver enters invalid keyword for category:
-                  Driver is informed and prompted to choose new keyword and/or category|
 
 US 05.01.01
 
@@ -50,7 +38,7 @@ US 05.01.01
                2. Driver confirms selection
                3. Driver is notified that the Rider will be notified of their acceptance|
 | Exceptions | 3. Driver is offline:
-                  Driver is informed and told that their acceptance will be sent when connection is reestablished|
+                  Acceptance is given when the update function is next invoked with an online connection. |
 
 US 05.01.02
 
