@@ -61,6 +61,10 @@ Add marker color in the map
 
 http://stackoverflow.com/questions/16598169/changing-colour-of-markers-google-map-v2-android
 
+Get URL output in the background
+
+http://stackoverflow.com/questions/6343166/how-to-fix-android-os-networkonmainthreadexception/6343299#6343299
+
 EditText in dialogue box
 
 http://stackoverflow.com/questions/10903754/input-text-dialog-android
@@ -68,10 +72,6 @@ http://stackoverflow.com/questions/10903754/input-text-dialog-android
 Concatenating Two String[] Objects
 
 http://stackoverflow.com/questions/80476/how-can-i-concatenate-two-arrays-in-java
-
-Show the zoom button on the map
-
-http://stackoverflow.com/questions/17412882/positioning-google-maps-v2-zoom-in-controls-in-android 
 
 # The following was used to record the videos for the Project:
 http://icecreamapps.com/Screen-Recorder/
