@@ -1,9 +1,6 @@
 CMPUT 301 Project Team 5
 Use Case Scenario for "Rider"
 Keith Mills
-Initially Created: October 10th, 2016
-*To-do after thinking this through with Eddie's advice. We're going to need a lot of back and forth handshaking to handle Wifi interruptions and the sort. 
-Also, should probably have "mini" user classes for potential customers/buyers (Riders and Drivers)
 
 US 01.01.01 and 10.01.01:
 
@@ -15,7 +12,7 @@ US 01.01.01 and 10.01.01:
 | Basic Flow | 1. Begin creating new request
  2. Rider enters start and end locations of route using map/text fields
  3. Rider creates request. |
-| Exceptions | 2. No WIFI, therefore unable to post request. App will attempt to post request once WIFI access has been restored. Notification will be given to user. Rider will also be restricted to using text fields.+ |
+| Exceptions | 2. No WIFI, therefore unable to post request. App will attempt to post request once WIFI access has been restored and the refresh function is invoked. |
 
 US 01.02.01:
 
@@ -38,8 +35,8 @@ US 01.03.01:
  2. Posted request is visible to Driver who accepts
  3. App notifies Rider who chooses to accept the offer from the Driver
  4. Confirmation is sent to the Driver |
-| Exceptions | 1. Rider loses WIFI between seeing notification and accepting. App notifies that they will have to try again once they have WIFI.
- 2. Driver does not received confirmation due to lack of WIFI. A timeout by the user will warn them. |
+| Exceptions | 1. Rider loses WIFI between seeing notification and accepting. App will wait to update until it's update function is invoked with an established connection.
+ 2. Driver does not received confirmation due to lack of WIFI. |
 
 US 01.04.01:
 
@@ -52,8 +49,8 @@ US 01.04.01:
 | Basic Flow | 1. User logs on as Rider. 
 2. Rider performs actions to cancel an existing open request. 
 3. Request disappears. 
-4. App sends information of cancellation to Driver's. |
-| Exceptions | 2. No WIFI at time of cancelation. In which case offers from Driver's will be handled by keeping a log of cancelled requests and sending them back a message regarding the cancellation. |
+4. The next time the Driver updates their Requests it is gone. |
+| Exceptions | 2. No WIFI at time of cancelation. Rider no longer sees it, regardless. |
 
 US 01.05.01:
 
@@ -64,7 +61,7 @@ US 01.05.01:
 | Preconditions | Request created by Rider. Request then accepted by Driver. |
 | Post conditions | Rider is contacting Driver. |
 | Basic Flow | When Driver sends acceptance to Request, contact info will be packaged along with it. This information is hidden in the request and not displayed to the Rider but is otherwise accessible to the program. Rider can then contact Driver using these fields on the app by clicking the field. The App will pass this information the Operating System which will pick another App to perform the phone call/write the email on. |
-| Exceptions | No info from Driver. Likely solutions are to simply say "N/A" (Default if Driver never filled out contact info) or not allow a Driver to accept requests without valid contact info. |
+| Exceptions | Driver did not fill in information. Rider doesn't have to accept their offer. |
 
 US 01.06.01:
 
@@ -75,7 +72,6 @@ US 01.06.01:
 | Preconditions | Rider has created a valid request |
 | Post conditions | Created request includes generated fee estimate. |
 | Basic Flow | Rider creates request from point a to point b. System uses coordinates to generate cost estimate. |
-| Exceptions | No connection: App will try to generate estimate when connection re-established. |
 
 US 01.07.01:
 
@@ -123,11 +119,9 @@ US 08.03.01:
 | Goal | Request made and pending WIFI connection |
 | Trigger | User logged on as Rider, creating request, but with no connection. |
 | Preconditions | No WIFI connection |
-| Post conditions | Request made, user notified that no wifi means no Driver's will see it. Told that the app will attempt to repost when Wifi is established. |
+| Post conditions | Request made, visible to Rider. |
 | Basic Flow | 1. User creates request while not having a WIFI connection. 
-2. App realizes this and posts notification about no wifi connection. 
-3. Says it will try to post it again when there is a connection. |
-| Exceptions | Lack of WIFI connection goes on for a very long time (1hr or more?), draining battery life. Possible solution would be to send additional notifications asking if the request is necessary or if they can delete it. |
+2. Request is made and visible, but not uploaded. Will be uploaded when the upload function is triggered and a connection exists. |
 
 US 01.09.01:
 
